@@ -1,0 +1,14 @@
+{
+  "name": "pawangunjkar",
+  "description": "Free tools for Java and Spring Boot developers.",
+  "owner": {
+    "name": "Pawan Gunjkar"
+  },
+  "plugins": [
+    {
+      "name": "bootmedic",
+      "source": "./plugin",
+      "description": "Checks Java and Spring Boot applications for upgrade blockers, slow database calls and the cause of crashes."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "bootmedic",
+  "displayName": "BootMedic",
+  "version": "1.0.0",
+  "description": "Checks Java and Spring Boot applications: what blocks an upgrade, which database calls are slow, and what caused a crash. Reads files on your computer and changes nothing in your project.",
+  "author": {
+    "name": "Pawan Gunjkar",
+    "url": "https://github.com/Pawangunjkar"
+  },
+  "homepage": "https://github.com/Pawangunjkar/bootmedic",
+  "repository": "https://github.com/Pawangunjkar/bootmedic",
+  "license": "MIT",
+  "keywords": ["java", "spring-boot", "upgrade", "migration", "hibernate", "jpa", "n-plus-one", "stack-trace", "thread-dump"]
+}

@@ -1,0 +1,87 @@
+{
+"boot": "4.1.4",
+"section": "ambiguous",
+"entries": {
+"org.hibernate.sql.ordering.antlr.ColumnReference": [
+"org.hibernate.metamodel.mapping.ordering.ast.ColumnReference",
+"org.hibernate.sql.ast.tree.expression.ColumnReference"
+],
+"org.hibernate.tuple.Instantiator": [
+"org.hibernate.annotations.Instantiator",
+"org.hibernate.metamodel.spi.Instantiator"
+],
+"org.springframework.batch.core.JobExecution": [
+"org.springframework.batch.core.job.JobExecution",
+"org.springframework.batch.core.repository.persistence.JobExecution"
+],
+"org.springframework.batch.core.JobInstance": [
+"org.springframework.batch.core.job.JobInstance",
+"org.springframework.batch.core.repository.persistence.JobInstance"
+],
+"org.springframework.batch.core.JobParameter": [
+"org.springframework.batch.core.job.parameters.JobParameter",
+"org.springframework.batch.core.repository.persistence.JobParameter"
+],
+"org.springframework.batch.core.StepExecution": [
+"org.springframework.batch.core.repository.persistence.StepExecution",
+"org.springframework.batch.core.step.StepExecution"
+],
+"org.springframework.boot.actuate.endpoint.web.reactive.ControllerEndpointHandlerMapping": [
+"org.springframework.boot.webflux.actuate.endpoint.web.ControllerEndpointHandlerMapping",
+"org.springframework.boot.webmvc.actuate.endpoint.web.ControllerEndpointHandlerMapping"
+],
+"org.springframework.boot.actuate.endpoint.web.servlet.ControllerEndpointHandlerMapping": [
+"org.springframework.boot.webflux.actuate.endpoint.web.ControllerEndpointHandlerMapping",
+"org.springframework.boot.webmvc.actuate.endpoint.web.ControllerEndpointHandlerMapping"
+],
+"org.springframework.boot.actuate.web.mappings.reactive.HandlerFunctionDescription": [
+"org.springframework.boot.webflux.actuate.web.mappings.HandlerFunctionDescription",
+"org.springframework.boot.webmvc.actuate.web.mappings.HandlerFunctionDescription"
+],
+"org.springframework.boot.actuate.web.mappings.reactive.RequestMappingConditionsDescription": [
+"org.springframework.boot.webflux.actuate.web.mappings.RequestMappingConditionsDescription",
+"org.springframework.boot.webmvc.actuate.web.mappings.RequestMappingConditionsDescription"
+],
+"org.springframework.boot.actuate.web.mappings.servlet.HandlerFunctionDescription": [
+"org.springframework.boot.webflux.actuate.web.mappings.HandlerFunctionDescription",
+"org.springframework.boot.webmvc.actuate.web.mappings.HandlerFunctionDescription"
+],
+"org.springframework.boot.actuate.web.mappings.servlet.RequestMappingConditionsDescription": [
+"org.springframework.boot.webflux.actuate.web.mappings.RequestMappingConditionsDescription",
+"org.springframework.boot.webmvc.actuate.web.mappings.RequestMappingConditionsDescription"
+],
+"org.springframework.boot.web.reactive.error.DefaultErrorAttributes": [
+"org.springframework.boot.webflux.error.DefaultErrorAttributes",
+"org.springframework.boot.webmvc.error.DefaultErrorAttributes"
+],
+"org.springframework.boot.web.reactive.error.ErrorAttributes": [
+"org.springframework.boot.webflux.error.ErrorAttributes",
+"org.springframework.boot.webmvc.error.ErrorAttributes"
+],
+"org.springframework.boot.web.reactive.filter.OrderedHiddenHttpMethodFilter": [
+"org.springframework.boot.servlet.filter.OrderedHiddenHttpMethodFilter",
+"org.springframework.boot.webflux.filter.OrderedHiddenHttpMethodFilter"
+],
+"org.springframework.boot.web.servlet.error.DefaultErrorAttributes": [
+"org.springframework.boot.webflux.error.DefaultErrorAttributes",
+"org.springframework.boot.webmvc.error.DefaultErrorAttributes"
+],
+"org.springframework.boot.web.servlet.error.ErrorAttributes": [
+"org.springframework.boot.webflux.error.ErrorAttributes",
+"org.springframework.boot.webmvc.error.ErrorAttributes"
+],
+"org.springframework.classify.util.MethodInvoker": [
+"org.springframework.batch.infrastructure.support.MethodInvoker",
+"org.springframework.test.context.MethodInvoker"
+],
+"org.springframework.data.gemfire.repository.query.annotation.Limit": [
+"org.hibernate.query.spi.Limit",
+"org.springframework.data.domain.Limit",
+"org.springframework.data.redis.connection.Limit"
+],
+"org.springframework.retry.annotation.Retryable": [
+"org.springframework.core.retry.Retryable",
+"org.springframework.resilience.annotation.Retryable"
+]
+}
+}
