@@ -14,6 +14,10 @@ Then ask: "What blocks moving this project to Spring Boot 4?"
 
 You need Python 3.10 or newer. Nothing else is installed.
 
+## Want someone to do the upgrade?
+
+BootMedic is free. Its author, Pawan Gunjkar, also does [Spring Boot upgrades at a fixed price](https://payhip.com/pgdevtools/spring-boot-upgrades), and the first check is free.
+
 ## Work on it
 
 The scripts in `plugin/skills/*/scripts` are generated from three open-source MCP servers. Change the tools there, then rebuild:
